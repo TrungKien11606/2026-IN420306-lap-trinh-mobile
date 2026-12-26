@@ -1,0 +1,13 @@
+{
+  "rules": {
+    "users": {
+      ".read": "auth != null && root.child('users').child(auth.uid).child('role').val() === 'Admin' && root.child('users').child(auth.uid).child('status').val() === 'Active'",
+      ".write": "auth != null && root.child('users').child(auth.uid).child('role').val() === 'Admin' && root.child('users').child(auth.uid).child('status').val() === 'Active'",
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid",
+        ".write": "auth != null && auth.uid === $uid && newData.exists() && ((!data.exists() && newData.child('role').val() === 'User' && newData.child('status').val() === 'Active') || (data.exists() && data.child('status').val() === 'Active' && newData.child('role').val() === data.child('role').val() && newData.child('status').val() === data.child('status').val()))",
+        ".validate": "newData.hasChildren(['fullName', 'email', 'role', 'status', 'createdAt'])"
+      }
+    }
+  }
+}

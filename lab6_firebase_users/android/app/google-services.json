@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "944870149278",
+    "firebase_url": "https://laptrinhmobile-4da86-default-rtdb.firebaseio.com",
+    "project_id": "laptrinhmobile-4da86",
+    "storage_bucket": "laptrinhmobile-4da86.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:944870149278:android:b47604df548a7734707f8f",
+        "android_client_info": {
+          "package_name": "com.in420306.lab6_firebase_users"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBvjZLE8AFOI50T7CYOjGWAJd5pUL2kspw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
